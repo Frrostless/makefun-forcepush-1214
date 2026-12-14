@@ -1,7 +1,7 @@
 import os
 
-# Friday force-push excuse entry, version 4 (champion): one line, 200 characters or fewer.
-ENTRY = "Marcus left a TODO in 2019 saying \"clean this up\"; I cleaned up everything after it, including Marcus's commits."
+# Friday force-push excuse entry, version 5: one line, 200 characters or fewer.
+ENTRY = "Apologies, Dana: I preserved your \"do not merge\" warning perfectly — it is the only thing left in main."
 
 assert 1 <= len(ENTRY) <= 200, len(ENTRY)
 
