@@ -1,7 +1,7 @@
 import os
 
-# Friday force-push excuse entry, version 2: one line, 200 characters or fewer.
-ENTRY = "Standup ended with \"any blockers?\" and nobody said \"the entire history of the project,\" so I took that as consent."
+# Friday force-push excuse entry, version 3: one line, 200 characters or fewer.
+ENTRY = "I force-pushed because main had 214 commits since Monday and only three were mine; I was not deleting history, I was outvoted by it."
 
 assert 1 <= len(ENTRY) <= 200, len(ENTRY)
 
